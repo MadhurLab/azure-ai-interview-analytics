@@ -276,7 +276,7 @@ The backend automatically creates the required Blob Storage container and upload
 Modern React interface for conducting AI-powered interview simulations.
 
 <p align="center">
-<img src="assets/Dashboard.png" width="1000"/>
+<img src="assets/dashboard.png" width="1000"/>
 </p>
 
 ---
